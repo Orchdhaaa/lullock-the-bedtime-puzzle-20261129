@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="title">
+  <h1>Lullock</h1>
+  <p>a bedtime puzzle</p>
+</header>
+<canvas id="game" aria-label="Lullock: turn the brass moon-dial slowly to settle three stars into the constellation, then breathe"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<footer class="bar">
+  <p id="hint">Drag the dial, or use &#8592; &#8594; — settle the three stars, then breathe.</p>
+  <p id="count">0 of 3 stars settled — turn the dial, slowly</p>
+  <p class="controls">
+    <button id="sound" type="button">sound: on</button>
+    <button id="again" type="button" style="display: none">begin again</button>
+  </p>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
